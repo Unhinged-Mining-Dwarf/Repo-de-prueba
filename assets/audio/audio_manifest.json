@@ -1,0 +1,26 @@
+{
+  "music": {
+    "menu_theme": {
+      "file": "music/menu_theme.ogg",
+      "description": "Tema musical del menu principal."
+    }
+  },
+  "sfx": {
+    "click": {
+      "file": "sfx/click.wav",
+      "description": "Sonido corto para botones y casillas."
+    },
+    "flag": {
+      "file": "sfx/flag.wav",
+      "description": "Sonido para marcar una bandera."
+    },
+    "mine": {
+      "file": "sfx/mine.wav",
+      "description": "Sonido para revelar una mina."
+    },
+    "win": {
+      "file": "sfx/win.wav",
+      "description": "Sonido de victoria."
+    }
+  }
+}
