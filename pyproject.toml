@@ -1,0 +1,8 @@
+[project]
+name = "buscaminas-demo"
+version = "0.1.0"
+description = "Repositorio bare-bones para demo de Jira y GitHub con un juego de Buscaminas."
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = ["buscaminas"]
