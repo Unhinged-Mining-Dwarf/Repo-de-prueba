@@ -11,6 +11,7 @@ Este repo esta intencionalmente en modo bare-bones. No implementa el juego todav
 Incluye solo:
 
 - paquete Python minimo
+- entorno musical base
 - punto de entrada ejecutable
 - prueba smoke con `unittest`
 - documento de cronograma inicial
@@ -54,5 +55,7 @@ SCRUM-7 Preparar funcionalidad de menus y botones
 ## Estructura
 
 - `buscaminas/`: codigo Python del proyecto.
+- `assets/audio/`: recursos de musica y efectos de sonido.
 - `tests/`: pruebas iniciales.
+- `docs/audio.md`: convenciones del entorno musical.
 - `docs/cronograma.md`: tareas del cronograma para orientar ramas y PRs.
